@@ -1,4 +1,4 @@
-export const VERSION = ''
+export const VERSION = 'v1.3.0'
 export const REPO = 'https://github.com/skryfon-org/gostrata'
 export const PKG = 'https://pkg.go.dev/github.com/skryfon-org/gostrata'
 export const INSTALL_CMD = 'go install github.com/skryfon-org/gostrata@latest'
