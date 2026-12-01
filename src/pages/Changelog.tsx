@@ -8,6 +8,22 @@ type Release = { version: string; date: string; summary: string; changes: { type
 
 // Newest first. Mirrors the published GitHub releases.
 const releases: Release[] = [
+  {
+    version: 'v1.3.0',
+    date: '2026-12-01',
+    summary: 'First versioned release: clean-architecture project generator with an interactive stack wizard, field-aware generators, Docker support and install scripts.',
+    changes: [
+      { type: 'feat', text: 'Add install scripts for Linux/macOS and Windows.' },
+      { type: 'feat', text: 'Add types layer for request, input, and response DTOs.' },
+      { type: 'feat', text: 'Field-aware generators, auto-registration, DB/router choice, release tooling.' },
+      { type: 'feat', text: 'Generate Dockerfile and .dockerignore for new projects.' },
+      { type: 'feat', text: 'Initial commit of the gostrata CLI with employee-360 clean architecture.' },
+      { type: 'feat', text: 'Interactive stack wizard and --orm flag.' },
+      { type: 'fix', text: 'Address review findings for stack wizard.' },
+      { type: 'fix', text: 'Gofmt generated Go files before writing.' },
+      { type: 'fix', text: 'Harden generated Dockerfile (go.sum, SQLite data dir, image tag).' },
+    ],
+  },
 ]
 
 const badge = {
